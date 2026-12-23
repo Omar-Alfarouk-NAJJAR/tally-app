@@ -1,0 +1,48 @@
+name: tally
+description: "Tally - Çevrimdışı Öncelikli (Offline-First) OMR Optik Form Okuyucu."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  pdf: ^3.14.0
+  printing: ^6.0.0
+  opencv_dart: ^2.3.3
+  image_picker: ^1.2.4
+  path_provider: ^2.1.7
+  gal: ^3.0.2
+  share_plus: ^13.3.1
+  sqflite: ^2.4.8
+  path: ^1.9.1
+  excel_plus: ^2.29.4
+  camera: ^0.12.2
+  file_selector: ^1.1.0
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.4.8
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fonts/Roboto-Regular.ttf
+    - assets/fonts/Roboto-Bold.ttf
+    - assets/images/tally_logo_mark.png
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/tally_launcher_icon.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/tally_adaptive_foreground.png"
+  remove_alpha_ios: true
